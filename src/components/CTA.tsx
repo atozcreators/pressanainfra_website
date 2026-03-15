@@ -48,15 +48,6 @@ export default function CTA() {
         .cta-left   { animation: cta-fade .65s cubic-bezier(.16,1,.3,1) both; }
         .cta-right  { animation: cta-fade .65s cubic-bezier(.16,1,.3,1) .12s both; }
         .success-in { animation: success-in .5s cubic-bezier(.16,1,.3,1) both; }
-
-        .shimmer-text {
-          background: linear-gradient(90deg,#e8c08a 0%,#fff 40%,#e8c08a 60%,#d4a96a 100%);
-          background-size: 200% auto;
-          -webkit-background-clip: text;
-          -webkit-text-fill-color: transparent;
-          background-clip: text;
-          animation: shimmer 4s linear infinite;
-        }
         .form-input {
           background: rgba(255,255,255,0.07);
           border: 1.5px solid rgba(255,255,255,0.12);
@@ -301,7 +292,7 @@ export default function CTA() {
                     <button
                       onClick={handleSubmit}
                       disabled={isSubmitting || !formData.name || !formData.phone}
-                      className="group relative w-full inline-flex items-center justify-center gap-3 bg-secondary text-white font-bold text-sm py-4 rounded-2xl overflow-hidden shadow-xl shadow-secondary/30 hover:shadow-2xl hover:shadow-secondary/40 hover:-translate-y-0.5 disabled:opacity-50 disabled:cursor-not-allowed disabled:hover:translate-y-0 transition-all duration-300 mt-1"
+                      className="btn btn-primary group relative w-full inline-flex items-center justify-center gap-3 bg-secondary text-white font-bold text-sm py-4 overflow-hidden shadow-xl shadow-secondary/30 hover:shadow-2xl hover:shadow-secondary/40 hover:-translate-y-0.5 disabled:opacity-50 disabled:cursor-not-allowed disabled:hover:translate-y-0 transition-all duration-300 mt-1"
                     >
                       <span className="absolute inset-0 bg-gradient-to-r from-transparent via-white/15 to-transparent -translate-x-full group-hover:translate-x-full transition-transform duration-700" />
                       {isSubmitting ? (

@@ -11,97 +11,90 @@ const tabs = [
   {
     key: 'connectivity', icon: Train, label: 'Connectivity', color: 'primary',
     items: [
-      { name: 'Trichy Road, L&T Bypass',        time: '5 min',  dist: '2 km'   },
-      { name: 'Podanur Railway Station',          time: '8 min',  dist: '3 km'   },
-      { name: 'Podanur Bus Stand',                time: '8 min',  dist: '3 km'   },
-      { name: 'Coimbatore Railway Station',       time: '20 min', dist: '9 km'   },
-      { name: 'Coimbatore International Airport', time: '25 min', dist: '12 km'  },
-      { name: 'Ukkadam & Singanallur Bus Stands', time: '15 min', dist: '6 km'   },
+      { name: 'Trichy Road, L&T Bypass', time: '5 min', dist: '2 km' },
+      { name: 'Podanur Railway Station', time: '8 min', dist: '3 km' },
+      { name: 'Podanur Bus Stand', time: '8 min', dist: '3 km' },
+      { name: 'Coimbatore Railway Station', time: '20 min', dist: '9 km' },
+      { name: 'Coimbatore International Airport', time: '25 min', dist: '12 km' },
+      { name: 'Ukkadam & Singanallur Bus Stands', time: '15 min', dist: '6 km' },
     ],
   },
   {
     key: 'shopping', icon: ShoppingBag, label: 'Shopping', color: 'secondary',
     items: [
-      { name: 'Brookfields Mall',        time: '12 min', dist: '5 km' },
-      { name: 'Fun Republic Mall',       time: '15 min', dist: '6 km' },
-      { name: 'Prozone Mall',            time: '18 min', dist: '7 km' },
+      { name: 'Brookfields Mall', time: '12 min', dist: '5 km' },
+      { name: 'Fun Republic Mall', time: '15 min', dist: '6 km' },
+      { name: 'Prozone Mall', time: '18 min', dist: '7 km' },
       { name: 'PVR / Cinepolis Cinemas', time: '12 min', dist: '5 km' },
-      { name: 'Kovai Kondattam Park',    time: '20 min', dist: '9 km' },
-      { name: 'VOC Park & Zoo',          time: '18 min', dist: '8 km' },
+      { name: 'Kovai Kondattam Park', time: '20 min', dist: '9 km' },
+      { name: 'VOC Park & Zoo', time: '18 min', dist: '8 km' },
     ],
   },
   {
     key: 'education', icon: GraduationCap, label: 'Education', color: 'primary',
     items: [
-      { name: 'Rathinam College of Arts',         time: '10 min', dist: '7 km'   },
-      { name: 'Karpagam Medical College',         time: '10 min', dist: '7 km'   },
-      { name: 'Nirmala College for Women',        time: '10 min', dist: '7 km'   },
-      { name: 'PSG College of Technology',        time: '15 min', dist: '9.6 km' },
-      { name: 'Sri Krishna College of Engg.',     time: '20 min', dist: '8 km'   },
-      { name: 'Karpagam Inst. of Technology',     time: '15 min', dist: '8.7 km' },
+      { name: 'Rathinam College of Arts', time: '10 min', dist: '7 km' },
+      { name: 'Karpagam Medical College', time: '10 min', dist: '7 km' },
+      { name: 'Nirmala College for Women', time: '10 min', dist: '7 km' },
+      { name: 'PSG College of Technology', time: '15 min', dist: '9.6 km' },
+      { name: 'Sri Krishna College of Engg.', time: '20 min', dist: '8 km' },
+      { name: 'Karpagam Inst. of Technology', time: '15 min', dist: '8.7 km' },
     ],
   },
   {
     key: 'healthcare', icon: Heart, label: 'Healthcare', color: 'secondary',
     items: [
-      { name: "St. Mary's Hospital",        time: '2 min',  dist: '0.5 km' },
-      { name: 'GEM Hospital',               time: '10 min', dist: '4 km'   },
-      { name: 'Coimbatore Kidney Centre',   time: '10 min', dist: '4 km'   },
-      { name: 'KG Hospital',                time: '15 min', dist: '6 km'   },
-      { name: 'Coimbatore Medical College', time: '15 min', dist: '7 km'   },
-      { name: 'PSG Hospitals',              time: '20 min', dist: '9 km'   },
+      { name: "St. Mary's Hospital", time: '2 min', dist: '0.5 km' },
+      { name: 'GEM Hospital', time: '10 min', dist: '4 km' },
+      { name: 'Coimbatore Kidney Centre', time: '10 min', dist: '4 km' },
+      { name: 'KG Hospital', time: '15 min', dist: '6 km' },
+      { name: 'Coimbatore Medical College', time: '15 min', dist: '7 km' },
+      { name: 'PSG Hospitals', time: '20 min', dist: '9 km' },
     ],
   },
 ]
 
 /* ── Table data ── */
 const tableRows = [
-  { name: "St. Mary's Hospital",               type: 'Hospital',        dist: '0.5 km', time: '2 mins'  },
-  { name: 'Rathinam College of Arts & Science', type: 'College',         dist: '7 km',   time: '10 mins' },
-  { name: 'Karpagam Medical College',           type: 'Medical College', dist: '7 km',   time: '10 mins' },
-  { name: 'Nirmala College for Women',          type: 'College',         dist: '7 km',   time: '10 mins' },
-  { name: 'GEM Hospital',                       type: 'Hospital',        dist: '4 km',   time: '10 mins' },
-  { name: 'Coimbatore Kidney Centre',           type: 'Hospital',        dist: '4 km',   time: '10 mins' },
-  { name: 'Brookfields Mall',                   type: 'Shopping',        dist: '5 km',   time: '12 mins' },
-  { name: 'PVR / Cinepolis Cinemas',            type: 'Shopping',        dist: '5 km',   time: '12 mins' },
-  { name: 'Sri Ramakrishna College',            type: 'College',         dist: '10 km',  time: '15 mins' },
-  { name: 'PSG College of Technology',          type: 'Engineering',     dist: '9.6 km', time: '15 mins' },
-  { name: 'Karpagam Inst. of Technology',       type: 'Engineering',     dist: '8.7 km', time: '15 mins' },
-  { name: 'KG Hospital',                        type: 'Hospital',        dist: '6 km',   time: '15 mins' },
-  { name: 'CMCH Hospital',                      type: 'Hospital',        dist: '7 km',   time: '15 mins' },
-  { name: 'Fun Republic Mall',                  type: 'Shopping',        dist: '6 km',   time: '15 mins' },
-  { name: 'Podanur Railway Station',            type: 'Transport',       dist: '3 km',   time: '8 mins'  },
-  { name: 'Sri Krishna College of Engg.',       type: 'Engineering',     dist: '8 km',   time: '20 mins' },
-  { name: 'Coimbatore Railway Station',         type: 'Transport',       dist: '9 km',   time: '20 mins' },
-  { name: 'PSG Hospitals',                      type: 'Hospital',        dist: '9 km',   time: '20 mins' },
-  { name: 'Prozone Mall',                       type: 'Shopping',        dist: '7 km',   time: '18 mins' },
-  { name: 'Coimbatore Airport',                 type: 'Transport',       dist: '12 km',  time: '25 mins' },
+  { name: "St. Mary's Hospital", type: 'Hospital', dist: '0.5 km', time: '2 mins' },
+  { name: 'Rathinam College of Arts & Science', type: 'College', dist: '7 km', time: '10 mins' },
+  { name: 'Karpagam Medical College', type: 'Medical College', dist: '7 km', time: '10 mins' },
+  { name: 'Nirmala College for Women', type: 'College', dist: '7 km', time: '10 mins' },
+  { name: 'GEM Hospital', type: 'Hospital', dist: '4 km', time: '10 mins' },
+  { name: 'Coimbatore Kidney Centre', type: 'Hospital', dist: '4 km', time: '10 mins' },
+  { name: 'Brookfields Mall', type: 'Shopping', dist: '5 km', time: '12 mins' },
+  { name: 'PVR / Cinepolis Cinemas', type: 'Shopping', dist: '5 km', time: '12 mins' },
+  { name: 'Sri Ramakrishna College', type: 'College', dist: '10 km', time: '15 mins' },
+  { name: 'PSG College of Technology', type: 'Engineering', dist: '9.6 km', time: '15 mins' },
+  { name: 'Karpagam Inst. of Technology', type: 'Engineering', dist: '8.7 km', time: '15 mins' },
+  { name: 'KG Hospital', type: 'Hospital', dist: '6 km', time: '15 mins' },
+  { name: 'CMCH Hospital', type: 'Hospital', dist: '7 km', time: '15 mins' },
+  { name: 'Fun Republic Mall', type: 'Shopping', dist: '6 km', time: '15 mins' },
+  { name: 'Podanur Railway Station', type: 'Transport', dist: '3 km', time: '8 mins' },
+  { name: 'Sri Krishna College of Engg.', type: 'Engineering', dist: '8 km', time: '20 mins' },
+  { name: 'Coimbatore Railway Station', type: 'Transport', dist: '9 km', time: '20 mins' },
+  { name: 'PSG Hospitals', type: 'Hospital', dist: '9 km', time: '20 mins' },
+  { name: 'Prozone Mall', type: 'Shopping', dist: '7 km', time: '18 mins' },
+  { name: 'Coimbatore Airport', type: 'Transport', dist: '12 km', time: '25 mins' },
 ]
 
 const typeMeta: Record<string, { badge: string; dot: string }> = {
-  College:          { badge: 'bg-primary/10 text-primary border-primary/20',           dot: 'bg-primary'       },
-  'Medical College':{ badge: 'bg-secondary/10 text-secondary border-secondary/20',     dot: 'bg-secondary'     },
-  Engineering:      { badge: 'bg-primary/10 text-primary border-primary/20',           dot: 'bg-primary'       },
-  Hospital:         { badge: 'bg-red-50 text-red-600 border-red-200',                  dot: 'bg-red-500'       },
-  Shopping:         { badge: 'bg-amber-50 text-amber-700 border-amber-200',            dot: 'bg-amber-500'     },
-  Transport:        { badge: 'bg-sky-50 text-sky-700 border-sky-200',                  dot: 'bg-sky-500'       },
-}
-
-const timeColor = (t: string) => {
-  const m = parseInt(t)
-  if (m <= 5)  return 'bg-emerald-50 text-emerald-700'
-  if (m <= 15) return 'bg-primary/8 text-primary'
-  return 'bg-secondary/8 text-secondary'
+  College: { badge: 'bg-primary/10 text-primary border-primary/20', dot: 'bg-primary' },
+  'Medical College': { badge: 'bg-secondary/10 text-secondary border-secondary/20', dot: 'bg-secondary' },
+  Engineering: { badge: 'bg-primary/10 text-primary border-primary/20', dot: 'bg-primary' },
+  Hospital: { badge: 'bg-red-50 text-red-600 border-red-200', dot: 'bg-red-500' },
+  Shopping: { badge: 'bg-amber-50 text-amber-700 border-amber-200', dot: 'bg-amber-500' },
+  Transport: { badge: 'bg-sky-50 text-sky-700 border-sky-200', dot: 'bg-sky-500' },
 }
 
 const types = ['All', 'College', 'Medical College', 'Engineering', 'Hospital', 'Shopping', 'Transport']
 
 export default function Location() {
   const ref = useRef<HTMLDivElement>(null)
-  const [visible, setVisible]   = useState(false)
+  const [visible, setVisible] = useState(false)
   const [activeTab, setActiveTab] = useState(0)
-  const [filter, setFilter]     = useState('All')
-  const [search, setSearch]     = useState('')
+  const [filter, setFilter] = useState('All')
+  const [search, setSearch] = useState('')
 
   useEffect(() => {
     const obs = new IntersectionObserver(
@@ -113,9 +106,9 @@ export default function Location() {
   }, [])
 
   const filtered = tableRows.filter(r => {
-    const matchType   = filter === 'All' || r.type === filter
+    const matchType = filter === 'All' || r.type === filter
     const matchSearch = r.name.toLowerCase().includes(search.toLowerCase()) ||
-                        r.type.toLowerCase().includes(search.toLowerCase())
+      r.type.toLowerCase().includes(search.toLowerCase())
     return matchType && matchSearch
   })
 
@@ -126,24 +119,19 @@ export default function Location() {
       <style>{`
         @keyframes loc-fade  { from{opacity:0;transform:translateY(18px)} to{opacity:1;transform:translateY(0)} }
         @keyframes tab-slide { from{opacity:0;transform:translateX(12px)} to{opacity:1;transform:translateX(0)} }
-        @keyframes shimmer   { 0%{background-position:-200% center} 100%{background-position:200% center} }
         @keyframes row-in    { from{opacity:0;transform:translateX(-6px)} to{opacity:1;transform:translateX(0)} }
 
         .loc-show   { animation: loc-fade  .6s cubic-bezier(.16,1,.3,1) both; }
         .tab-show   { animation: tab-slide .3s  cubic-bezier(.16,1,.3,1) both; }
         .loc-hidden { opacity:0; }
 
-        .shimmer-text {
-          background:linear-gradient(90deg,var(--color-secondary) 0%,#d4a96a 40%,var(--color-secondary) 60%,#c4893a 100%);
-          background-size:200% auto;
-          -webkit-background-clip:text;-webkit-text-fill-color:transparent;
-          background-clip:text;animation:shimmer 4s linear infinite;
-        }
-
         /* ── Scrollable tbody trick ── */
         .scroll-table         { border-collapse: separate; border-spacing: 0; width: 100%; }
-        .scroll-table thead   { display: table; width: 100%; table-layout: fixed; }
-        .scroll-table thead th{
+
+        /* KEY FIX: subtract scrollbar width from thead so columns align */
+        .scroll-table thead   { display: table; width: calc(100% - 5px); table-layout: fixed; }
+
+        .scroll-table thead th {
           position: sticky; top: 0; z-index: 2;
           background: #fafafa;
           font-size: 10.5px; font-weight: 800;
@@ -224,11 +212,11 @@ export default function Location() {
           <div className="grid lg:grid-cols-[1.15fr_1fr] gap-6 lg:gap-8 mb-10 items-stretch">
 
             {/* Map */}
-            <div className="relative rounded-3xl overflow-hidden shadow-xl shadow-primary/10 border border-gray-100 min-h-[340px]">
+            <div className="relative rounded-sm overflow-hidden shadow-xl shadow-primary/10 border border-gray-200 min-h-[340px]">
               <iframe
                 title="Golden Grove Location"
                 src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3916.5!2d76.9855!3d11.0168!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTHCsDAxJzAwLjUiTiA3NsKwNTknMDcuOCJF!5e0!3m2!1sen!2sin!4v1"
-                className="w-full h-full border-0 absolute inset-0"
+                className="w-full h-full border-0 absolute inset-0 p-[12px] rounded-sm"
                 allowFullScreen
                 loading="lazy"
               />
@@ -244,7 +232,7 @@ export default function Location() {
             </div>
 
             {/* Tab pill nav + card */}
-            <div className="flex flex-col gap-3">
+            <div className="flex flex-col gap-3 bg-white p-[12px] border border-gray-200 rounded-sm">
               {/* Pills */}
               <div className="flex items-center gap-2 flex-wrap">
                 {tabs.map((t, i) => {
@@ -254,7 +242,7 @@ export default function Location() {
                     <button
                       key={t.key}
                       onClick={() => setActiveTab(i)}
-                      className={`inline-flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-wider px-3.5 py-2 rounded-xl border transition-all duration-200
+                      className={`inline-flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-wider px-3.5 py-2 rounded-sm border transition-all duration-200
                         ${active
                           ? t.color === 'primary'
                             ? 'bg-primary text-white border-primary shadow-md shadow-primary/20'
@@ -272,7 +260,7 @@ export default function Location() {
               {/* Tab card */}
               <div
                 key={activeTab}
-                className="tab-show bg-white border border-gray-100 rounded-3xl shadow-lg shadow-primary/5 overflow-hidden flex-1"
+                className="tab-show bg-white border border-gray-200 rounded-sm shadow-lg shadow-primary/5 overflow-hidden flex-1"
               >
                 {/* Card header */}
                 <div className={`px-5 py-4 flex items-center gap-3 border-b border-gray-100 ${tab.color === 'primary' ? 'bg-primary/4' : 'bg-secondary/4'}`}>
@@ -290,7 +278,7 @@ export default function Location() {
 
                 {/* Items */}
                 <div className="divide-y divide-gray-50">
-                  {tab.items.map((item, i) => (
+                  {tab.items.map((item) => (
                     <div
                       key={item.name}
                       className="flex items-center justify-between px-5 py-3.5 hover:bg-gray-50/60 transition-colors group"
@@ -321,7 +309,7 @@ export default function Location() {
           </div>
 
           {/* ══ BOTTOM — Scrollable Datatable ══ */}
-          <div className="bg-white rounded-3xl border border-gray-100 shadow-2xl shadow-primary/6 overflow-hidden">
+          <div className="bg-white rounded-sm border border-gray-200 shadow-2xl shadow-primary/6 overflow-hidden">
 
             {/* Table toolbar */}
             <div className="px-6 py-5 border-b border-gray-100">
@@ -344,7 +332,7 @@ export default function Location() {
                     value={search}
                     onChange={e => setSearch(e.target.value)}
                     placeholder="Search places…"
-                    className="pl-9 pr-4 py-2.5 text-sm bg-gray-50 border border-gray-200 rounded-xl focus:outline-none focus:border-primary focus:ring-2 focus:ring-primary/10 transition-all w-48 placeholder:text-gray-400 text-gray-700"
+                    className="pl-9 pr-4 py-2.5 text-sm bg-gray-50 border border-gray-200 rounded-sm focus:outline-none focus:border-primary focus:ring-2 focus:ring-primary/10 transition-all w-48 placeholder:text-gray-400 text-gray-700"
                   />
                 </div>
               </div>
@@ -375,16 +363,15 @@ export default function Location() {
               <table className="scroll-table">
                 <thead>
                   <tr>
-                    <th style={{ width:'44%' }} className="text-left">Institution / Place</th>
-                    <th style={{ width:'22%' }} className="text-left">Type</th>
-                    <th style={{ width:'17%' }} className="text-left">Distance</th>
-                    <th style={{ width:'17%' }} className="text-left">Travel Time</th>
+                    <th className="text-left">Institution / Place</th>
+                    <th className="text-left">Type</th>
+                    <th className="text-left">Distance</th>
                   </tr>
                 </thead>
                 <tbody>
                   {filtered.length === 0 ? (
                     <tr>
-                      <td colSpan={4} className="text-center py-12 text-gray-400 text-sm">
+                      <td colSpan={3} className="text-center py-12 text-gray-400 text-sm">
                         No results found for &quot;{search}&quot;
                       </td>
                     </tr>
@@ -396,7 +383,6 @@ export default function Location() {
                           {/* Name */}
                           <td>
                             <div className="flex items-center gap-2.5">
-                              <span className={`w-2 h-2 rounded-full shrink-0 ${meta.dot}`} />
                               <span className="font-semibold text-gray-800">{row.name}</span>
                             </div>
                           </td>
@@ -415,14 +401,6 @@ export default function Location() {
                               <span className="font-bold text-gray-700 text-[13px]">{row.dist}</span>
                             </div>
                           </td>
-
-                          {/* Time */}
-                          <td>
-                            <div className={`inline-flex items-center gap-1.5 text-[12px] font-bold px-3 py-1 rounded-full ${timeColor(row.time)}`}>
-                              <Clock size={10} />
-                              {row.time}
-                            </div>
-                          </td>
                         </tr>
                       )
                     })
@@ -437,14 +415,6 @@ export default function Location() {
                 Showing <span className="font-bold text-gray-600">{filtered.length}</span> of{' '}
                 <span className="font-bold text-gray-600">{tableRows.length}</span> places
               </p>
-              <div className="flex items-center gap-1.5">
-                <span className="w-2 h-2 rounded-full bg-emerald-500" />
-                <span className="text-[10px] font-semibold text-gray-400">&lt; 5 min</span>
-                <span className="w-2 h-2 rounded-full bg-primary ml-2" />
-                <span className="text-[10px] font-semibold text-gray-400">5–15 min</span>
-                <span className="w-2 h-2 rounded-full bg-secondary ml-2" />
-                <span className="text-[10px] font-semibold text-gray-400">&gt; 15 min</span>
-              </div>
             </div>
 
           </div>

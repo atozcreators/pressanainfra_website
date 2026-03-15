@@ -85,13 +85,6 @@ export default function FAQ() {
         .faq-item:nth-child(5) { animation-delay:.33s; }
         .faq-item:nth-child(6) { animation-delay:.40s; }
         .faq-hidden { opacity:0; }
-        @keyframes shimmer { 0%{background-position:-200% center} 100%{background-position:200% center} }
-        .shimmer-text {
-          background:linear-gradient(90deg,var(--color-secondary) 0%,#d4a96a 40%,var(--color-secondary) 60%,#c4893a 100%);
-          background-size:200% auto;
-          -webkit-background-clip:text; -webkit-text-fill-color:transparent;
-          background-clip:text; animation:shimmer 4s linear infinite;
-        }
       `}</style>
 
       <section ref={ref} className="relative bg-background py-12 lg:py-20 px-5 sm:px-8 lg:px-20 overflow-hidden">

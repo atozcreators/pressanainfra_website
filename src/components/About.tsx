@@ -56,7 +56,7 @@ export default function About() {
             {/* Main image */}
             <div className="relative rounded-3xl overflow-hidden shadow-2xl shadow-primary/10">
               <img
-                src="https://images.unsplash.com/photo-1626178793926-22b28830aa30?w=700&q=80"
+                src="./images/image-2.jpg"
                 alt="Golden Grove community"
                 className="w-full aspect-[4/3] object-cover"
               />
@@ -122,8 +122,7 @@ export default function About() {
               ))}
             </ul>
 
-            <button className="group inline-flex items-center gap-3 bg-primary text-white font-bold text-sm px-7 py-3.5 rounded-2xl shadow-lg shadow-primary/20 hover:shadow-xl hover:shadow-primary/30 hover:-translate-y-0.5 transition-all duration-300 overflow-hidden relative">
-              <span className="absolute inset-0 bg-gradient-to-r from-transparent via-white/10 to-transparent -translate-x-full group-hover:translate-x-full transition-transform duration-700" />
+            <button className="btn btn-prymary !bg-[#101010]">
               <span className="relative">Explore Project</span>
               <span className="relative w-7 h-7 bg-white/15 rounded-xl flex items-center justify-center group-hover:bg-white/25 transition-colors">
                 <ArrowRight size={13} className="group-hover:translate-x-0.5 transition-transform" />

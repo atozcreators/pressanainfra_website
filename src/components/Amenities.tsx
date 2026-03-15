@@ -179,13 +179,6 @@ export default function Amenities() {
         @keyframes shimmer  { 0%{background-position:-200% center} 100%{background-position:200% center} }
         @keyframes feat-in  { from{opacity:0;transform:translateY(28px)} to{opacity:1;transform:translateY(0)} }
 
-        .shimmer-text {
-          background:linear-gradient(90deg,var(--color-secondary) 0%,#d4a96a 40%,var(--color-secondary) 60%,#c4893a 100%);
-          background-size:200% auto;
-          -webkit-background-clip:text;-webkit-text-fill-color:transparent;
-          background-clip:text;animation:shimmer 4s linear infinite;
-        }
-
         .feature-row { animation: feat-in .7s cubic-bezier(.16,1,.3,1) both; }
       `}</style>
 

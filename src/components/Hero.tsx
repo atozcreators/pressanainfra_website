@@ -1,6 +1,6 @@
 'use client'
 
-import { MapPin, ArrowRight, Clock, ShieldCheck, Trees, Home, Maximize2, MapPinned, LandPlot, Building } from 'lucide-react'
+import { MapPin, ArrowRight, Clock, ShieldCheck, Trees, Maximize2, MapPinned, Building } from 'lucide-react'
 import { useState } from "react"
 import EnquireModal from './enquire-modal'
 
@@ -34,7 +34,7 @@ export default function Hero() {
         .fade-up-6{animation:fade-up .6s ease .5s both;}
 
         .shimmer-text{
-          background:linear-gradient(90deg,var(--color-secondary) 0%,#d4a96a 40%,var(--color-secondary) 60%,#c4893a 100%);
+          background:linear-gradient(90deg, #2b2521 0%, #af8342 40%, #2b2521 70%, #d68e2f 100%);;
           background-size:200% auto;
           -webkit-background-clip:text;
           -webkit-text-fill-color:transparent;
@@ -54,6 +54,20 @@ export default function Hero() {
       `}</style>
 
       <section className="relative min-h-screen bg-background overflow-hidden">
+
+        {/* ── Video Background ── */}
+        <video
+          autoPlay
+          loop
+          muted
+          playsInline
+          className="absolute inset-0 w-full h-full object-cover z-0"
+        >
+          <source src="./videos/hero-vid.mp4" type="video/mp4" />
+        </video>
+
+        {/* ── Black Overlay ── */}
+        <div className="absolute inset-0 bg-white/65 z-[1]" />
 
         {/* ── Full page background blobs ── */}
         <div className="pointer-events-none absolute -top-32 -left-32 w-[500px] h-[500px] rounded-full bg-primary/5 blur-3xl" />
@@ -85,23 +99,27 @@ export default function Hero() {
             <div className="relative z-10">
 
               {/* Eyebrow */}
-              <div className="fade-up-1 inline-flex items-center gap-2 bg-primary/10 border border-primary/20 text-primary text-[11px] font-bold uppercase tracking-[0.22em] px-4 py-2 rounded-full mb-7">
+              <div className="fade-up-1 inline-flex items-center gap-2 bg-black/40 border border-secondary/20 text-white text-[11px] font-bold uppercase tracking-[0.22em] px-4 py-2 rounded-full mb-7">
                 <MapPin size={10} className="shrink-0" />
                 Nanjundapuram · Coimbatore
               </div>
 
               {/* Headline */}
               <h1 className="fade-up-2 tracking-tight leading-[1.06]">
-                <span className="block text-[clamp(0.7rem,1.8vw,1.1rem)] font-semibold text-gray-400 uppercase tracking-[0.35em] mb-2">
+                <span className="block text-[clamp(0.7rem,1.8vw,1.1rem)] font-semibold text-white-400 uppercase tracking-[0.35em] mb-2">
                   Bespoke
                 </span>
-                <span
-                  className="block text-[clamp(2.8rem,5.5vw,4.6rem)] font-black text-gray-900"
-                  style={{ fontFamily: 'Georgia, serif' }}
-                >
-                  Lifestyle
-                </span>
-                <span className="block text-[clamp(1.6rem,3.2vw,2.8rem)] font-light text-gray-600 -mt-1">
+
+                <div className="fade-up-3 flex items-center gap-3 my-6">
+                  <span
+                    className="block text-[clamp(2.8rem,5.5vw,4.6rem)] font-black text-gray-900 shimmer-text"
+                    style={{ fontFamily: 'Georgia, serif' }}
+                  >
+                    Lifestyle
+                  </span>
+                </div>
+
+                <span className="block text-[clamp(1.6rem,3.2vw,2.8rem)] font-light text-gray-900 -mt-1">
                   Living Plots
                 </span>
               </h1>
@@ -116,18 +134,18 @@ export default function Hero() {
               </div>
 
               {/* Body */}
-              <p className="fade-up-3 text-gray-500 text-[14.5px] leading-relaxed max-w-md">
+              <p className="fade-up-3 text-gray-900 text-[14.5px] leading-relaxed max-w-md">
                 An exclusive gated community crafted for those who seek a refined way of living — where thoughtful design meets the serenity of Nanjundapuram.
               </p>
 
               {/* Coming soon */}
-              <div className="fade-up-4 mt-5 inline-flex items-center gap-2.5 bg-secondary/8 border border-secondary/25 rounded-sm px-5 py-3">
+              <div className="fade-up-4 mt-5 inline-flex items-center gap-2.5 bg-secondary/8 border border-secondary rounded-sm px-5 py-3">
                 <span className="relative flex h-2.5 w-2.5 shrink-0">
-                  <span className="animate-ping absolute inset-0 rounded-full bg-secondary opacity-50" />
-                  <span className="relative h-2.5 w-2.5 rounded-full bg-secondary block" />
+                  <span className="animate-ping absolute inset-0 rounded-full bg-[#76440f] opacity-50" />
+                  <span className="relative h-2.5 w-2.5 rounded-full bg-[#76440f] block" />
                 </span>
-                <Clock size={12} className="text-secondary" />
-                <span className="text-secondary font-bold text-xs tracking-widest uppercase">Plots Coming Soon</span>
+                <Clock size={12} className="text-[#76440f]" />
+                <span className="text-[#76440f] font-bold text-xs tracking-widest uppercase">Plots Coming Soon</span>
               </div>
 
               {/* CTAs */}
@@ -153,7 +171,7 @@ export default function Hero() {
                 ].map(({ label, icon: Icon }) => (
                   <span
                     key={label}
-                    className="inline-flex items-center gap-1.5 text-[11px] font-semibold text-primary bg-primary/8 border border-primary/18 px-3 py-1.5 rounded-xl"
+                    className="inline-flex items-center gap-1.5 text-[11px] font-semibold bg-black/40 border border-secondary/20 text-white px-3 py-1.5 rounded-xl"
                   >
                     <Icon size={11} />
                     {label}
@@ -174,12 +192,12 @@ export default function Hero() {
             <div className="anim-spin-rev absolute inset-0 m-auto w-[calc(100%+48px)] h-[calc(100%+48px)] rounded-[2.5rem] border border-secondary/18 pointer-events-none" />
 
             {/* ── THE CARD ── */}
-            <div className="relative rounded-3xl overflow-hidden shadow-2xl shadow-primary/15 border border-white/80">
+            <div className="relative rounded-3xl overflow-hidden shadow-2xl shadow-primary/15 border border-gray/100">
 
               {/* Image */}
               <div className="relative aspect-[4/5] sm:aspect-[3/4] overflow-hidden">
                 <img
-                  src="https://images.unsplash.com/photo-1580587771525-78b9dba3b914?w=900&q=85"
+                  src="./images/image-1.jpg"
                   alt="Golden Grove plots"
                   className="w-full h-full object-cover"
                 />
@@ -188,33 +206,6 @@ export default function Hero() {
                 <div className="absolute inset-0 bg-gradient-to-t from-gray-900/60 via-transparent to-transparent" />
                 {/* Subtle primary tint */}
                 <div className="absolute inset-0 bg-primary/8 mix-blend-multiply" />
-
-                {/* ── Scattered shapes ON the image ── */}
-
-                {/* Top-left cluster */}
-                <div className="anim-float-up absolute top-5 left-5 w-12 h-12 rounded-full border-2 border-white/30" />
-                <div className="absolute top-12 left-14 w-3 h-3 bg-secondary/80 rotate-45" />
-                <div className="absolute top-4 left-16 w-2 h-2 rounded-full bg-white/50" />
-
-                {/* Top-right cluster */}
-                <div className="anim-float-down absolute top-6 right-6 w-9 h-9 border-2 border-white/25 rotate-45" />
-                <div className="absolute top-14 right-5 w-2.5 h-2.5 rounded-full bg-secondary/60" />
-                <div className="absolute top-4 right-16 w-4 h-4 rounded-full border border-white/40" />
-
-                {/* Mid-right */}
-                <div className="anim-float-lr absolute top-[40%] right-4 w-8 h-8 rounded-full bg-white/10 border border-white/30" />
-                <div className="absolute top-[48%] right-12 w-3 h-3 bg-secondary/50 rotate-12" />
-
-                {/* Rotating ring in center of image */}
-                <div className="absolute top-[30%] left-[50%] -translate-x-1/2 -translate-y-1/2 w-24 h-24 pointer-events-none">
-                  <div className="anim-spin-slow w-full h-full rounded-full border border-dashed border-white/20" />
-                  <div className="anim-pulse-ring absolute inset-3 rounded-full border border-white/15" />
-                </div>
-
-                {/* Bottom scattered dots */}
-                <div className="absolute bottom-[30%] left-8 w-2 h-2 rounded-full bg-white/40" />
-                <div className="absolute bottom-[35%] left-20 w-1.5 h-1.5 rounded-full bg-secondary/60" />
-                <div className="absolute bottom-[28%] right-10 w-2 h-2 rounded-full bg-white/30" />
 
                 {/* ── Floating glass cards INSIDE card ── */}
 
@@ -254,12 +245,12 @@ export default function Hero() {
               </div>{/* end image */}
 
               {/* ── Card footer strip ── */}
-              <div className="bg-white px-5 py-4 flex items-center justify-between border-t border-gray-100">
+              <div className="bg-gray-50 px-5 py-4 flex items-center justify-between border-t border-gray-100">
                 <div>
                   <p className="text-[10px] font-bold uppercase tracking-widest text-secondary mb-0.5">Project</p>
                   <p className="text-sm font-black text-gray-900">Golden Grove · Pressana Infra</p>
                 </div>
-                <div className="flex items-center gap-1.5 bg-primary/10 border border-primary/20 px-3 py-1.5 rounded-full">
+                <div className="flex items-center gap-1.5 bg-secondary/8 border border-primary/20 px-3 py-1.5 rounded-full">
                   <MapPin size={10} className="text-primary" />
                   <span className="text-[10px] font-bold text-primary">Coimbatore</span>
                 </div>

@@ -14,15 +14,6 @@ export default function Footer() {
 
   return (
     <>
-      <style>{`
-        @keyframes shimmer { 0%{background-position:-200% center} 100%{background-position:200% center} }
-        .shimmer-text {
-          background:linear-gradient(90deg,var(--color-secondary) 0%,#d4a96a 40%,var(--color-secondary) 60%,#c4893a 100%);
-          background-size:200% auto;
-          -webkit-background-clip:text; -webkit-text-fill-color:transparent;
-          background-clip:text; animation:shimmer 4s linear infinite;
-        }
-      `}</style>
 
       <footer className="relative bg-[#131210] overflow-hidden">
 
