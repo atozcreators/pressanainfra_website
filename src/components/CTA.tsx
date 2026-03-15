@@ -98,7 +98,7 @@ export default function CTA() {
 
         {/* ── Background decorations ── */}
         <div className="anim-spin-slow pointer-events-none absolute -top-28 -right-28 w-[500px] h-[500px] rounded-full border-2 border-dashed border-secondary/80" />
-        <div className="anim-spin-slow pointer-events-none absolute -bottom-24 -left-24 w-96 h-96 rounded-full border border-secondary/60" style={{ animationDirection:'reverse' }} />
+        <div className="anim-spin-slow pointer-events-none absolute -bottom-24 -left-24 w-96 h-96 rounded-full border-2 border-dashed border-secondary/60" style={{ animationDirection:'reverse' }} />
         <div className="anim-float-up  pointer-events-none absolute top-8  left-10  w-12 h-12 rounded-full border-2 border-white/30" />
         <div className="               pointer-events-none absolute top-16 left-24  w-3  h-3  bg-secondary/60 rotate-45" />
         <div className="anim-float-down pointer-events-none absolute top-10 right-16 w-9  h-9  border-2 border-white/30 rotate-45" />
