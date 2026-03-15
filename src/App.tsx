@@ -22,7 +22,7 @@ export default function App() {
       <Amenities />
       <Location />
       <FAQ />
-      <CTA onEnquireClick={openEnquire} />
+      <CTA/>
       <Footer />
 
       <EnquireModal isOpen={isEnquireOpen} onClose={() => setIsEnquireOpen(false)} />
