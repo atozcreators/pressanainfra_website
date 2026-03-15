@@ -201,7 +201,7 @@ export default function Amenities() {
 
         {/* ── Section header ── */}
         <div className="relative z-10 px-5 sm:px-8 lg:px-20 pt-16 lg:pt-24 pb-16">
-          <div className="max-w-6xl mx-auto text-center">
+          <div className="w-full text-center">
 
             <div className="inline-flex items-center gap-2 bg-primary/6 border border-primary/15 text-primary text-[10px] font-bold uppercase tracking-[0.25em] px-4 py-2 rounded-full mb-5">
               <Star size={10} className="fill-primary" />
@@ -230,7 +230,7 @@ export default function Amenities() {
 
         {/* ── Feature rows ── */}
         <div className="relative z-10 px-5 sm:px-8 lg:px-20 pb-20 lg:pb-28">
-          <div className="max-w-6xl mx-auto space-y-20 lg:space-y-28">
+          <div className="w-full space-y-20 lg:space-y-28">
             {features.map((f, i) => (
               <FeatureRow key={f.label} feature={f} visible={visible} index={i} />
             ))}
