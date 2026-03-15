@@ -195,7 +195,7 @@ export default function Location() {
         <div className="pointer-events-none absolute top-0 left-1/2 -translate-x-1/2 w-[700px] h-56 bg-primary/3 blur-3xl rounded-full" />
         <div className="pointer-events-none absolute bottom-0 right-0 w-80 h-80 rounded-full bg-secondary/4 blur-3xl" />
 
-        <div className={`max-w-6xl mx-auto ${!visible ? 'loc-hidden' : 'loc-show'}`}>
+        <div className={`w-full ${!visible ? 'loc-hidden' : 'loc-show'}`}>
 
           {/* ── Section header ── */}
           <div className="text-center mb-12">

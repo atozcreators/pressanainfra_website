@@ -239,7 +239,7 @@ export default function Amenities() {
 
         {/* ── Bottom all-amenities strip ── */}
         <div className="relative z-10 bg-white border-t border-gray-100 px-5 sm:px-8 lg:px-20 py-10">
-          <div className="max-w-6xl mx-auto">
+          <div className="w-full">
             <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-6">
 
               <div>
