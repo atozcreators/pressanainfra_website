@@ -20,7 +20,7 @@ export default function Header({ onEnquireClick }: HeaderProps) {
   ]
 
   return (
-    <header className="sticky top-0 z-50 bg-background backdrop-blur-md border-b-2 border-black-200 shadow-sm !absolute w-full">
+    <header className="!sticky top-0 z-50 bg-background backdrop-blur-md border-b-2 border-black-200 shadow-sm !absolute w-full">
       <div className="w-full px-6 lg:px-20">
         <div className="flex items-center justify-between h-20">
           {/* Logo */}
